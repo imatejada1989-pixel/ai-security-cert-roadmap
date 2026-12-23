@@ -1,0 +1,1663 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-03",
+  "currency": "USD",
+  "notes": "Prices and rules read Dec 3, 2026. Official vendor pages preferred; secondary sources are labeled. Study hours are this project's planning estimates unless noted. Confirm any price on the vendor page before spending.",
+  "phases": [
+    {
+      "id": "P0",
+      "name": "Free groundwork",
+      "goal": "Learn the vocabulary clients use before spending money.",
+      "cert_ids": [],
+      "free_resources": [
+        "owasp-llm-top10",
+        "nist-ai-rmf"
+      ],
+      "fixed_months": 1,
+      "notes": "Read the OWASP LLM Top 10 and the NIST AI RMF plus its GenAI profile. About 15-30 hours total, spread over about a month at light pace."
+    },
+    {
+      "id": "P1",
+      "name": "Foundation",
+      "goal": "Prove core security knowledge.",
+      "cert_ids": [
+        "comptia-security-plus"
+      ],
+      "notes": "Security+ also counts as a 1-year experience waiver toward CISSP (ISC2 approved list)."
+    },
+    {
+      "id": "P2",
+      "name": "Hands-on offense",
+      "goal": "Prove you can do a real pentest and write the report, since that is what a services client buys.",
+      "cert_ids": [
+        "tcm-pjpt",
+        "tcm-pnpt"
+      ],
+      "notes": "Vouchers include training and a free retake. TCM runs sales; check the price on the day."
+    },
+    {
+      "id": "P3",
+      "name": "Business framework",
+      "goal": "Sell and deliver ISMS and audit-readiness work.",
+      "cert_ids": [
+        "pecb-iso27001-li"
+      ],
+      "notes": "Take the Provisional Implementer credential first since it needs no experience."
+    },
+    {
+      "id": "P4",
+      "name": "Cloud security (pick one cloud)",
+      "goal": "Cover the cloud your first clients actually use.",
+      "cert_ids": [
+        "ms-sc-500"
+      ],
+      "notes": "Default is Azure SC-500 because the exam is cheapest and renews free. Swap for AWS Security Specialty or Google PCSE if your clients use those. AWS and Google both assume more experience."
+    },
+    {
+      "id": "P5",
+      "name": "Management credibility",
+      "goal": "Get the credential that enterprise buyers and RFPs ask for.",
+      "cert_ids": [
+        "isc2-cissp"
+      ],
+      "notes": "Pass the exam and take Associate of ISC2 status while building the 5 years. CISM (optional) needs management experience and has its own 5-year window."
+    },
+    {
+      "id": "P6",
+      "name": "AI security and governance",
+      "goal": "Add the AI-specific offering.",
+      "cert_ids": [
+        "comptia-secai",
+        "iapp-aigp"
+      ],
+      "notes": "SecAI+ is the only AI security cert here with no certification gate. AIGP covers the governance and policy side."
+    },
+    {
+      "id": "P7",
+      "name": "Optional advanced offense",
+      "goal": "OSCP+ if clients or partners ask for it by name.",
+      "cert_ids": [
+        "offsec-oscp"
+      ],
+      "optional": true,
+      "notes": "Expensive and roughly 321 hours of course content. Decide after P2 based on demand."
+    },
+    {
+      "id": "P8",
+      "name": "AI security management (long term)",
+      "goal": "AAISM once a full CISSP or CISM is active.",
+      "cert_ids": [
+        "isaca-aaism"
+      ],
+      "notes": "Cannot be started until a full CISSP or CISM is held. That means experience years first."
+    }
+  ],
+  "certifications": [
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "CPE requirement and cycle length for CC",
+        "Training cost"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 199,
+      "cost_source": 0,
+      "cost_notes": "ISC2 price table lists CC exam at US $199. The free 'One Million Certified in Cybersecurity' program closed to new enrollments May 20, 2026 (secondary summary of ISC2 FAQ); only holders of an unexpired exam code can sit free, by Dec 31, 2026.",
+      "study_hours": {
+        "low": 30,
+        "high": 60,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": 50,
+        "cycle_fee_usd": null,
+        "notes": "AMF US $50 for members who hold only CC. CPE requirement and cycle length not confirmed in the pages read."
+      },
+      "experience_window_years": null,
+      "prerequisites": "No degree, cybersecurity or work experience required; basic IT knowledge recommended. Minimum age 16 (per search summary of ISC2 FAQ).",
+      "proves": "Entry-level grasp of security principles, access control, network security and operations.",
+      "phase": null,
+      "optional": true,
+      "id": "isc2-cc",
+      "name": "ISC2 Certified in Cybersecurity (CC)",
+      "issuer": "ISC2",
+      "category": "foundation",
+      "sources": [
+        {
+          "url": "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "CC exam US $199"
+        },
+        {
+          "url": "https://www.isc2.org/policies-procedures/amfs-overview",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "CC-only AMF US $50"
+        },
+        {
+          "url": "https://www.isc2.org/landing/1mcc",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Free program closed to new enrollments (as summarized by search)"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "SY0-801 domain weights (not read)"
+      ],
+      "training_usd_low": 149,
+      "training_usd_high": 599,
+      "exam_usd": 439,
+      "cost_source": 1,
+      "cost_notes": "Voucher US $439 ($579 with Retake Assurance), same for V7 and V8 (secondary, prices read Nov 2026). Training: CertMaster Study Guide/eBook US $149 and CertMaster Learn US $599 (both from a secondary price guide). Voucher valid 12 months, so buy it when 4-6 weeks from ready.",
+      "study_hours": {
+        "low": 80,
+        "high": 120,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 3,
+        "cpe_required": 50,
+        "cpe_cycle_years": 3,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": 150,
+        "notes": "50 CEUs plus $150 CE fee per 3-year cycle. No fee if you pass the latest exam or earn a higher CompTIA cert that renews it."
+      },
+      "experience_window_years": null,
+      "prerequisites": "None required. CompTIA recommends a security administrator with 2 years of hands-on experience. V8 launched Nov 17, 2026; V7 (SY0-701) English retires Jun 11, 2027.",
+      "proves": "Core hands-on security skills for a security administrator with about 2 years of experience. ISO 17024 accredited through ANAB.",
+      "phase": "P1",
+      "optional": false,
+      "id": "comptia-security-plus",
+      "name": "CompTIA Security+ (SY0-801, V8)",
+      "issuer": "CompTIA",
+      "category": "foundation",
+      "sources": [
+        {
+          "url": "https://www.comptia.org/en-us/certifications/security/v8/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "SY0-801 details, launch date, recommended experience"
+        },
+        {
+          "url": "https://www.cysoro.com/blog/comptia-security-exam-cost/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Voucher $439 / $579, 12-month validity, price change June 1, 2026"
+        },
+        {
+          "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Security+ CE fee $150 per 3 years"
+        },
+        {
+          "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Security+ needs 50 CEUs"
+        },
+        {
+          "url": "https://techjacksolutions.com/it-certifications/comptia/security-plus/cost/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "CertMaster Learn $599, study guide $149"
+        },
+        {
+          "url": "https://www.comptia.org/en-us/certifications/security/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "V7 English retirement June 11, 2027"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "PJPT expiry policy",
+        "Exact length of the Practical Ethical Hacking course",
+        "Sale pricing may apply (TCM ran a Black Friday sale through Dec 4, 2026 on PNPT)"
+      ],
+      "training_usd_low": 0,
+      "training_usd_high": 0,
+      "exam_usd": 249,
+      "cost_source": 0,
+      "cost_notes": "Voucher US $249 includes one free retake and 12 months of Practical Ethical Hacking training (per TCM page summary).",
+      "study_hours": {
+        "low": 100,
+        "high": 140,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": null,
+        "notes": "Expiry policy for PJPT not confirmed in the pages read (PNPT states it does not expire)."
+      },
+      "experience_window_years": null,
+      "prerequisites": "None formal. Aimed at people without professional hacking experience (TCM says start with PJPT before PNPT).",
+      "proves": "Entry-level hands-on network and Active Directory pentesting, with a report.",
+      "phase": "P2",
+      "optional": false,
+      "id": "tcm-pjpt",
+      "name": "TCM Security Practical Junior Penetration Tester (PJPT)",
+      "issuer": "TCM Security",
+      "category": "offensive",
+      "sources": [
+        {
+          "url": "https://certifications.tcm-sec.com/pjpt/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "PJPT voucher price, via search summary of the official page"
+        },
+        {
+          "url": "https://certifications.tcm-sec.com/pnpt/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "TCM recommends PJPT before PNPT for people without professional experience"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [
+        {
+          "name": "Practical Ethical Hacking",
+          "weight": null
+        },
+        {
+          "name": "Windows Privilege Escalation",
+          "weight": null
+        },
+        {
+          "name": "Linux Privilege Escalation",
+          "weight": null
+        },
+        {
+          "name": "Open-Source Intelligence",
+          "weight": null
+        },
+        {
+          "name": "External Pentest Playbook",
+          "weight": null
+        }
+      ],
+      "unknowns": [],
+      "training_usd_low": 0,
+      "training_usd_high": 0,
+      "exam_usd": 499,
+      "cost_source": 0,
+      "cost_notes": "Regular US $499 (page showed $399 Black Friday sale ending Dec 4, 2026 11:59 PM ET). Includes one free retake and 12 months of 45+ hours of training. Exam is 5 days plus 2 days for the report.",
+      "study_hours": {
+        "low": 120,
+        "high": 180,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": null,
+        "notes": "Does not expire as of 04/17/2023 (TCM FAQ)."
+      },
+      "experience_window_years": null,
+      "prerequisites": "No formal prerequisites. Professional level exam; TCM recommends PJPT first for beginners. Any tools allowed, including AI tools, with disclosure in the report.",
+      "proves": "A full external and internal pentest: OSINT, Active Directory compromise, written report and a live 15-minute debrief.",
+      "phase": "P2",
+      "optional": false,
+      "id": "tcm-pnpt",
+      "name": "TCM Security Practical Network Penetration Tester (PNPT)",
+      "issuer": "TCM Security",
+      "category": "offensive",
+      "sources": [
+        {
+          "url": "https://certifications.tcm-sec.com/pnpt/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Price, format, included training, no expiry, free retake"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "PECB annual maintenance fee",
+        "PECB CPD requirement",
+        "Official PECB price (only partner prices found)"
+      ],
+      "training_usd_low": 589,
+      "training_usd_high": 2475,
+      "exam_usd": 0,
+      "cost_source": 0,
+      "cost_notes": "PECB says certification and exam fees are included in the course price, and a failed exam can be retaken free within 12 months. PECB does not list prices on that page. Partner prices (secondary): US eLearning about $589, self-paced $995, instructor-led $2,475.",
+      "study_hours": {
+        "low": 40,
+        "high": 70,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": null,
+        "notes": "PECB maintenance fees and CPD requirements not read. The course attendance gives 31 CPD credits."
+      },
+      "experience_window_years": null,
+      "prerequisites": "General knowledge of ISMS concepts and ISO/IEC 27001. Credential tiers: Provisional (none), Implementer (2 yrs, 200 hrs), Lead Implementer (5 yrs incl. 2 in infosec management, 300 hrs), Senior (10 yrs, 1,000 hrs).",
+      "proves": "Ability to plan and run an ISMS implementation to ISO/IEC 27001 and prepare a client for a third-party audit. The 'Provisional Implementer' credential needs no experience; full Lead Implementer needs 5 years and 300 ISMS project hours.",
+      "phase": "P3",
+      "optional": false,
+      "id": "pecb-iso27001-li",
+      "name": "PECB ISO/IEC 27001 Lead Implementer",
+      "issuer": "PECB",
+      "category": "business-framework",
+      "sources": [
+        {
+          "url": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-implementer",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Course, exam, credential tiers, fees included, free retake"
+        },
+        {
+          "url": "https://mindsetcyber.com/pecb-course-prices/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Partner price list incl. $589 eLearning"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Official PECB price",
+        "Audit-experience requirements by tier",
+        "Renewal"
+      ],
+      "training_usd_low": 589,
+      "training_usd_high": 2495,
+      "exam_usd": null,
+      "cost_source": null,
+      "cost_notes": "Secondary sources: PECB self-study $589 to $1,575, typical about $1,500, live partner about $2,475; CQI/IRCA-certified 5-day course $2,295 virtual or $2,495 in person (AEC). No official PECB price found.",
+      "study_hours": {
+        "low": 40,
+        "high": 70,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {},
+      "experience_window_years": null,
+      "prerequisites": "Training course plus exam; credential tiers need audit experience (details not read).",
+      "proves": "Ability to audit an ISMS against ISO/IEC 27001. Useful if the firm offers internal or readiness audits.",
+      "phase": null,
+      "optional": true,
+      "id": "pecb-iso27001-la",
+      "name": "PECB ISO/IEC 27001 Lead Auditor",
+      "issuer": "PECB",
+      "category": "business-framework",
+      "sources": [
+        {
+          "url": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-auditor",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Course page (listed by search; details not read)"
+        },
+        {
+          "url": "https://certmadeeasy.com/pecb-certification/cost",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "PECB cost ranges"
+        },
+        {
+          "url": "https://aec.llc/training/iso-27001-lead-auditor/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "CQI/IRCA course price"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [
+        {
+          "name": "Manage identity, access, and governance",
+          "weight": null
+        },
+        {
+          "name": "Secure storage, databases, and networking",
+          "weight": null
+        },
+        {
+          "name": "Secure compute",
+          "weight": null
+        },
+        {
+          "name": "Manage and monitor security posture",
+          "weight": null
+        }
+      ],
+      "unknowns": [
+        "Certification validity length",
+        "Official US price on Microsoft page",
+        "Free training links"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 165,
+      "cost_source": 1,
+      "cost_notes": "US $165 from secondary sources (Microsoft says price varies by country and its page text did not show a number). Microsoft Learn training cost not confirmed.",
+      "study_hours": {
+        "low": 80,
+        "high": 120,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": 0,
+        "cycle_fee_usd": 0,
+        "notes": "Microsoft says role-based certifications renew free through an online assessment. Validity length not shown on the pages read."
+      },
+      "experience_window_years": null,
+      "prerequisites": "No formal prerequisite. Microsoft expects practical Azure and hybrid administration experience and strong Microsoft Entra ID familiarity.",
+      "proves": "Securing Azure, hybrid and AI-enabled workloads: identity, storage and networking, compute, and security posture. Replaces the retired AZ-500.",
+      "phase": "P4",
+      "optional": false,
+      "id": "ms-sc-500",
+      "name": "Microsoft Certified: Cloud and AI Security Engineer Associate (exam SC-500)",
+      "issuer": "Microsoft",
+      "category": "cloud",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Certification overview, skills assessed, 120-minute exam"
+        },
+        {
+          "url": "https://howtoai.com/sc-500-study-guide/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "US $165 price"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "AZ-500 retired Aug 31, 2026"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [
+        {
+          "name": "Security and Risk Management",
+          "weight": null
+        },
+        {
+          "name": "Asset Security",
+          "weight": null
+        },
+        {
+          "name": "Security Architecture and Engineering",
+          "weight": null
+        },
+        {
+          "name": "Communication and Network Security",
+          "weight": null
+        },
+        {
+          "name": "Identity and Access Management (IAM)",
+          "weight": null
+        },
+        {
+          "name": "Security Assessment and Testing",
+          "weight": null
+        },
+        {
+          "name": "Security Operations",
+          "weight": null
+        },
+        {
+          "name": "Software Development Security",
+          "weight": null
+        }
+      ],
+      "unknowns": [
+        "Official ISC2 training prices (only reseller prices found)",
+        "Domain weights (not read)"
+      ],
+      "training_usd_low": 59,
+      "training_usd_high": 595,
+      "exam_usd": 749,
+      "cost_source": 0,
+      "cost_notes": "Exam US $749 (ISC2 price table). Training: Official Study Guide 10th ed. about $59 e-book / $74 print and ISC2 Official Self-Paced Training $595 regular (both secondary). Associate of ISC2 pays $50 AMF per year until upgraded ($85 difference to $135).",
+      "study_hours": {
+        "low": 200,
+        "high": 300,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 3,
+        "cpe_required": 120,
+        "cpe_cycle_years": 3,
+        "annual_fee_usd": 135,
+        "cycle_fee_usd": null,
+        "notes": "120 CPE per 3 years plus $135 per year. Associates: $50 per year and 15 CPE per year."
+      },
+      "experience_window_years": 6,
+      "prerequisites": "5 years cumulative full-time experience in 2+ of 8 domains. A degree or an approved credential (for example Security+, CCSP, CISM) can waive 1 year. Part-time counts if 20-34 hrs/week (2,080 part-time hours = 12 months). Without experience: pass the exam and become an Associate of ISC2, with 6 years to earn the experience.",
+      "proves": "Broad security leadership across 8 domains; the credential clients and procurement teams recognize most.",
+      "phase": "P5",
+      "optional": false,
+      "id": "isc2-cissp",
+      "name": "ISC2 CISSP",
+      "issuer": "ISC2",
+      "category": "management",
+      "sources": [
+        {
+          "url": "https://www.isc2.org/certifications/cissp/cissp-experience-requirements",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "5-year rule, waivers, part-time math, 8 domains, Associate path"
+        },
+        {
+          "url": "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "CISSP exam US $749"
+        },
+        {
+          "url": "https://www.isc2.org/policies-procedures/amfs-overview",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "AMF $135 members, $50 Associates, $85 upgrade difference"
+        },
+        {
+          "url": "https://www.isc2.org/certifications/associate",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Associate of ISC2: up to 6 years for CISSP, 15 CPE per year"
+        },
+        {
+          "url": "https://www.isc2.org/landing/CISSP-one-constant",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "120 CPE over 3 years"
+        },
+        {
+          "url": "https://www.lanterncyber.com/product-page/official-isc2-cissp-online-self-paced-training",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Official self-paced training $595"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [
+        {
+          "name": "Information Security Governance",
+          "weight": 18
+        },
+        {
+          "name": "Information Security Risk Management",
+          "weight": 20
+        },
+        {
+          "name": "Information Security Program",
+          "weight": 33
+        },
+        {
+          "name": "Incident Management",
+          "weight": 29
+        }
+      ],
+      "unknowns": [
+        "ISACA membership dues in US",
+        "Official price of review materials"
+      ],
+      "training_usd_low": 139,
+      "training_usd_high": 538,
+      "exam_usd": 760,
+      "cost_source": 0,
+      "cost_notes": "Exam US $575 ISACA members / $760 non-members (ISACA). ISACA membership dues vary by region and were not found. Study: CISM Review Manual 17.0 $139 non-member and QAE Database $399 non-member (secondary). Plus $50 application fee after passing. Updated exam outline effective Nov 3, 2026, so buy current materials only.",
+      "study_hours": {
+        "low": 120,
+        "high": 180,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 3,
+        "cpe_required": 120,
+        "cpe_cycle_years": 3,
+        "annual_fee_usd": 85,
+        "cycle_fee_usd": null,
+        "notes": "20 CPE per year, 120 per 3 years. Annual fee $45 members / $85 non-members, due by Jan 1."
+      },
+      "experience_window_years": 5,
+      "prerequisites": "Anyone can sit the exam. To be certified you need 5+ years of information security management experience across at least 3 of 4 domains, gained within 10 years before applying; waivers up to 2 years. Apply within 5 years of passing. One-time $50 application fee.",
+      "proves": "Security management: governance, risk, program, incident management.",
+      "phase": "P5",
+      "optional": true,
+      "id": "isaca-cism",
+      "name": "ISACA CISM",
+      "issuer": "ISACA",
+      "category": "management",
+      "sources": [
+        {
+          "url": "https://www.isaca.org/credentialing/cism",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Exam $575 / $760"
+        },
+        {
+          "url": "https://www.isaca.org/credentialing/cism/get-cism-certified",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Experience rule, $50 fee, 5-year window"
+        },
+        {
+          "url": "https://www.isaca.org/credentialing/cism/maintain-cism-certification",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "CPE and annual fee $45 / $85"
+        },
+        {
+          "url": "https://www.isaca.org/en/credentialing/-/media/fa494652c5f149289af38cef18328650.ashx",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Candidate guide: waivers max 2 years for CISM"
+        },
+        {
+          "url": "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-updates-cism-exam-content-outline-factoring-in-todays-technologies-security-responsibilities",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "New outline effective Nov 3, 2026; weights 18/20/33/29"
+        },
+        {
+          "url": "https://destcert.com/resources/cism-certification-cost/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Review Manual and QAE prices"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [
+        {
+          "name": "Basic AI concepts related to cybersecurity",
+          "weight": 17
+        },
+        {
+          "name": "Securing AI systems",
+          "weight": 40
+        },
+        {
+          "name": "AI-assisted security",
+          "weight": 24
+        },
+        {
+          "name": "AI governance, risk, and compliance",
+          "weight": 19
+        }
+      ],
+      "unknowns": [
+        "CompTIA official training prices"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 298,
+      "cost_source": 1,
+      "cost_notes": "Voucher US $298; $332 with Retake Assurance (secondary, read Oct-Nov 2026). A 'Complete Bundle with Retake' is listed at $628 by one secondary source; CompTIA training pricing not confirmed. Max 60 questions in 60 minutes.",
+      "study_hours": {
+        "low": 40,
+        "high": 70,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 3,
+        "cpe_required": 15,
+        "cpe_cycle_years": 3,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": 75,
+        "notes": "15 CEUs plus $75 CE fee per 3 years (CompTIA CE pages), or pass the latest version."
+      },
+      "experience_window_years": null,
+      "prerequisites": "None required. CompTIA recommends 3-4 years in IT with 2+ years hands-on cybersecurity, and Security+, CySA+, PenTest+ or equivalent. CompTIA says it is not entry level.",
+      "proves": "Securing AI systems, using AI in security operations, and AI governance, risk and compliance. CompTIA's first expansion certification, launched Feb 17, 2026.",
+      "phase": "P6",
+      "optional": false,
+      "id": "comptia-secai",
+      "name": "CompTIA SecAI+ (CY0-001)",
+      "issuer": "CompTIA",
+      "category": "ai-security",
+      "sources": [
+        {
+          "url": "https://www.comptia.org/en-us/certifications/secai/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Exam details, domains, recommended experience, launch date"
+        },
+        {
+          "url": "https://www.immunitysec.com/certifications/comptia-secai-plus/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "$298 / $332, 3-year renewal"
+        },
+        {
+          "url": "https://www.comptia.org/en-us/resources/ce/learn/continuing-education-renewal-fees/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "SecAI+ CE fee $75"
+        },
+        {
+          "url": "https://www.comptia.org/en-us/resources/ce/learn/earn-continuing-education-units-ceus/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "SecAI+ 15 CEUs"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Study topics/domain weights (not read)"
+      ],
+      "training_usd_low": 60,
+      "training_usd_high": 1195,
+      "exam_usd": 799,
+      "cost_source": 0,
+      "cost_notes": "Exam US $649 members / $799 non-members. Annual Professional Membership $295 (so membership plus member exam is $944, more than the $799 non-member price unless you want membership). AIGP Online Training $1,195; AIGP Practice Exam (digital) $60.",
+      "study_hours": {
+        "low": 40,
+        "high": 70,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 2,
+        "cpe_required": 20,
+        "cpe_cycle_years": 2,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": 250,
+        "notes": "20 CE credits per 2-year term plus $250 maintenance fee for non-members (first fee included in exam price). Covered by membership."
+      },
+      "experience_window_years": null,
+      "prerequisites": "No prerequisites listed on the exam store page. 100 questions, 2.75 hours, complete within one year of purchase.",
+      "proves": "Responsible and ethical development, deployment and management of AI systems; governance side of AI risk.",
+      "phase": "P6",
+      "optional": false,
+      "id": "iapp-aigp",
+      "name": "IAPP Artificial Intelligence Governance Professional (AIGP)",
+      "issuer": "IAPP",
+      "category": "ai-governance",
+      "sources": [
+        {
+          "url": "https://store.iapp.org/aigp-exam/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Prices, format, renewal, related products"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [
+        {
+          "name": "Cloud Concepts, Architecture and Design",
+          "weight": null
+        },
+        {
+          "name": "Cloud Data Security",
+          "weight": null
+        },
+        {
+          "name": "Cloud Platform & Infrastructure Security",
+          "weight": null
+        },
+        {
+          "name": "Cloud Application Security",
+          "weight": null
+        },
+        {
+          "name": "Cloud Security Operations",
+          "weight": null
+        },
+        {
+          "name": "Legal, Risk and Compliance",
+          "weight": null
+        }
+      ],
+      "unknowns": [
+        "Training price",
+        "CPE split confirmed only by secondary source"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 599,
+      "cost_source": 0,
+      "cost_notes": "Exam US $599 (ISC2 price table). Training prices not researched.",
+      "study_hours": {
+        "low": 120,
+        "high": 180,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 3,
+        "cpe_required": 90,
+        "cpe_cycle_years": 3,
+        "annual_fee_usd": 135,
+        "cycle_fee_usd": null,
+        "notes": "90 CPE per cycle, at least 60 cloud-related (secondary source, ISC2 handbook). AMF $135 (only one AMF if you hold several ISC2 certs)."
+      },
+      "experience_window_years": 6,
+      "prerequisites": "5 years cumulative IT experience, 3 in cybersecurity and 1 in a CCSP domain. Degree or CSA CCSK waives 1 year; an active CISSP waives all. Associate of ISC2 path available with 6 years to earn experience.",
+      "proves": "Vendor-neutral cloud security across 6 domains.",
+      "phase": null,
+      "optional": true,
+      "id": "isc2-ccsp",
+      "name": "ISC2 CCSP",
+      "issuer": "ISC2",
+      "category": "cloud",
+      "sources": [
+        {
+          "url": "https://www.isc2.org/certifications/ccsp/ccsp-experience-requirements",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Experience rules"
+        },
+        {
+          "url": "https://www.isc2.org/register-for-exam/isc2-exam-pricing",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "CCSP exam $599"
+        },
+        {
+          "url": "https://www.isc2.org/policies-procedures/amfs-overview",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "AMF $135"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Free training links"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 300,
+      "cost_source": 0,
+      "cost_notes": "US $300 (AWS page). 50% discount on the next exam once you hold any AWS certification. 65 questions, 170 minutes. Exam code SCS-C03 comes from a secondary source.",
+      "study_hours": {
+        "low": 100,
+        "high": 160,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 3,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": null,
+        "notes": "Valid 3 years; recertify by passing the latest version of the exam."
+      },
+      "experience_window_years": null,
+      "prerequisites": "No required certifications. AWS intends it for people with 5 years of IT security experience and 2+ years hands-on securing AWS workloads.",
+      "proves": "Designing and implementing security solutions on AWS.",
+      "phase": null,
+      "optional": true,
+      "id": "aws-security-specialty",
+      "name": "AWS Certified Security - Specialty (SCS-C03)",
+      "issuer": "Amazon Web Services",
+      "category": "cloud",
+      "sources": [
+        {
+          "url": "https://aws.amazon.com/certification/certified-security-specialty/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Cost, experience guidance, 3-year validity, 50% discount"
+        },
+        {
+          "url": "https://troytec.com/exam/scs-c03",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Exam code SCS-C03"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": {
+        "any_of": [
+          "ms-sc-500"
+        ],
+        "external_options": [
+          "Identity and Access Administrator Associate",
+          "Security Operations Analyst Associate"
+        ]
+      },
+      "topics": [
+        {
+          "name": "Design solutions that align with security best practices and priorities",
+          "weight": 22.5
+        },
+        {
+          "name": "Design security operations, identity, and compliance capabilities",
+          "weight": 27.5
+        },
+        {
+          "name": "Design security solutions for infrastructure",
+          "weight": 27.5
+        },
+        {
+          "name": "Design security solutions for applications and data",
+          "weight": 22.5
+        }
+      ],
+      "unknowns": [
+        "Validity length",
+        "Official price"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 165,
+      "cost_source": 2,
+      "cost_notes": "US $165 from a secondary source; Microsoft page did not show a price. English exam updated Oct 21, 2026.",
+      "study_hours": {
+        "low": 100,
+        "high": 150,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": 0,
+        "cycle_fee_usd": 0,
+        "notes": "Renews free by online assessment (Microsoft). Validity length not shown on the pages read."
+      },
+      "experience_window_years": null,
+      "prerequisites": "Hard rule: you must hold one of Identity and Access Administrator Associate (SC-300), Security Operations Analyst Associate (SC-200) or Cloud and AI Security Engineer Associate (SC-500). Expert-level experience recommended.",
+      "proves": "Designing Zero Trust security strategy across identity, infrastructure, apps, data and AI on Microsoft platforms.",
+      "phase": null,
+      "optional": true,
+      "id": "ms-sc-100",
+      "name": "Microsoft Certified: Cybersecurity Architect Expert (exam SC-100)",
+      "issuer": "Microsoft",
+      "category": "cloud",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Certification prerequisites"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Skills measured; weights are midpoints of the ranges Microsoft lists"
+        },
+        {
+          "url": "https://krakenshield.eu/knowledge/certifications/sc-100/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "US $165"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [
+        {
+          "name": "Configure access",
+          "weight": null
+        },
+        {
+          "name": "Secure communications and establish boundary protection",
+          "weight": null
+        },
+        {
+          "name": "Ensure data protection",
+          "weight": null
+        },
+        {
+          "name": "Manage operations",
+          "weight": null
+        },
+        {
+          "name": "Support compliance requirements",
+          "weight": null
+        }
+      ],
+      "unknowns": [
+        "Free training links"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 200,
+      "cost_source": 0,
+      "cost_notes": "US $200 plus tax. 2 hours, 50-60 questions.",
+      "study_hours": {
+        "low": 100,
+        "high": 150,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 2,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": null,
+        "notes": "Valid 2 years (per Google support pages as summarized by search); renew by retaking the exam, with a 50% renewal discount code."
+      },
+      "experience_window_years": null,
+      "prerequisites": "No prerequisites. Google recommends 3+ years of industry experience including more than 1 year designing and managing solutions on Google Cloud.",
+      "proves": "Designing and running secure workloads on Google Cloud, including AI workloads and the software supply chain.",
+      "phase": null,
+      "optional": true,
+      "id": "gcp-cloud-security-engineer",
+      "name": "Google Professional Cloud Security Engineer",
+      "issuer": "Google Cloud",
+      "category": "cloud",
+      "sources": [
+        {
+          "url": "https://cloud.google.com/learn/certification/cloud-security-engineer/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Fee, format, experience, areas assessed"
+        },
+        {
+          "url": "https://support.google.com/cloud-certification/answer/9907853?hl=en",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Renewal options (read via search summary)"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [
+        {
+          "name": "Enumeration and information gathering",
+          "weight": null
+        },
+        {
+          "name": "Web application attacks (XSS, SQLi, file upload, traversal)",
+          "weight": null
+        },
+        {
+          "name": "Password attacks and AV evasion basics",
+          "weight": null
+        },
+        {
+          "name": "Windows and Linux privilege escalation",
+          "weight": null
+        },
+        {
+          "name": "Pivoting and tunneling",
+          "weight": null
+        },
+        {
+          "name": "Active Directory attacks",
+          "weight": null
+        },
+        {
+          "name": "AWS enumeration and attacks",
+          "weight": null
+        },
+        {
+          "name": "Challenge labs and report writing",
+          "weight": null
+        }
+      ],
+      "unknowns": [
+        "OSCP+ renewal fees",
+        "When the promo pricing ends"
+      ],
+      "training_usd_low": 0,
+      "training_usd_high": 1000,
+      "exam_usd": 1749,
+      "cost_source": 0,
+      "cost_notes": "OffSec page showed: Course + Cert bundle (90 days, 1 exam attempt) $1,749 regular / $1,499 promo; Learn One (365 days, course, labs, 2 attempts) $2,749 regular / $2,199 promo; standalone OSCP+ exam $1,699. Promo end date not shown. Plan uses the regular bundle price and treats Learn One's extra $1,000 as the high end.",
+      "study_hours": {
+        "low": 250,
+        "high": 400,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 3,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": null,
+        "notes": "OSCP never expires; the '+' designation lasts 3 years and renews by passing a recert exam, another qualifying OffSec exam, or OffSec's CPE program. Fees for renewal not read."
+      },
+      "experience_window_years": null,
+      "prerequisites": "No formal prerequisites. OffSec strongly recommends TCP/IP networking, Windows and Linux administration experience, and basic Bash or Python scripting. Course content is 321 hours.",
+      "proves": "Hands-on penetration testing under a 24-hour proctored exam; the most recognized pentest credential.",
+      "phase": "P7",
+      "optional": true,
+      "id": "offsec-oscp",
+      "name": "OffSec OSCP+ (PEN-200)",
+      "issuer": "OffSec",
+      "category": "offensive",
+      "sources": [
+        {
+          "url": "https://www.offsec.com/courses/pen-200/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Prices, prerequisites, exam format, OSCP+ renewal paths, 321 hours of content"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": {
+        "any_of": [
+          "isc2-cissp",
+          "isaca-cism"
+        ],
+        "external_options": []
+      },
+      "topics": [
+        {
+          "name": "AI Governance and Program Management",
+          "weight": 31
+        },
+        {
+          "name": "AI Risk and Opportunity Management",
+          "weight": 31
+        },
+        {
+          "name": "AI Technologies and Controls",
+          "weight": 38
+        }
+      ],
+      "unknowns": [
+        "Official training prices",
+        "Validity length stated only by a secondary source"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 599,
+      "cost_source": 0,
+      "cost_notes": "Exam US $459 members / $599 non-members plus $50 application fee. 6-month eligibility window after registering. Outline changes May 18, 2027, with new prep material from Apr 20, 2027. Study hours of 60-90 from a secondary source (an estimate, not ISACA's).",
+      "study_hours": {
+        "low": 60,
+        "high": 90,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {
+        "validity_years": 3,
+        "cpe_required": 30,
+        "cpe_cycle_years": 3,
+        "annual_fee_usd": 35,
+        "cycle_fee_usd": null,
+        "notes": "10 AI-related CPE per year (ISACA). Annual fee $20 members / $35 non-members covering all ISACA advanced certs (secondary). Must keep CISM/CISSP active."
+      },
+      "experience_window_years": null,
+      "prerequisites": "Hard rule: an ACTIVE CISM or CISSP is required to register and to apply. A secondary source says associate status does not count. One-time $50 application fee.",
+      "proves": "Managing security risk from enterprise AI: governance and program management, risk, technologies and controls. ISACA calls it the first and only AI-centric security management certification.",
+      "phase": "P8",
+      "optional": false,
+      "id": "isaca-aaism",
+      "name": "ISACA Advanced in AI Security Management (AAISM)",
+      "issuer": "ISACA",
+      "category": "ai-security",
+      "sources": [
+        {
+          "url": "https://www.isaca.org/credentialing/aaism",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Prices, CISM/CISSP gate, outline change"
+        },
+        {
+          "url": "https://www.isaca.org/credentialing/aaism/get-aaism-certified",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Application fee, 10 CPE per year in AI"
+        },
+        {
+          "url": "https://www.immunitysec.com/certifications/aaism/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Domain weights, annual fees, 3-year period"
+        },
+        {
+          "url": "https://cybertrainingguide.org/isaca-aaism/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Associate status does not qualify"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "pilot-announced",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Name",
+        "Price",
+        "Experience requirement",
+        "CPE requirement",
+        "Launch date (a secondary report says expected 2027)"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": null,
+      "cost_source": null,
+      "cost_notes": "No price announced. ISC2 says AMF is expected to be in line with its portfolio at US $135.",
+      "study_hours": null,
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": 135,
+        "cycle_fee_usd": null,
+        "notes": "Expected AMF about $135; CPE requirements not yet set."
+      },
+      "experience_window_years": null,
+      "prerequisites": "Unknown. Name, price and requirements will be announced only if the pilot succeeds.",
+      "proves": "Planned to cover AI fundamentals, governance, data and model security, secure architecture, operations and AI threats. Not available yet.",
+      "phase": null,
+      "optional": true,
+      "id": "isc2-ai-security-tbd",
+      "name": "ISC2 AI security certification (name not announced)",
+      "issuer": "ISC2",
+      "category": "ai-security",
+      "sources": [
+        {
+          "url": "https://www.isc2.org/new-ai-certification",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Program status updated Nov 4, 2026; name, pricing, CPE not set"
+        },
+        {
+          "url": "https://www.isc2.org/Insights/2026/10/isc2-releases-ai-security-certification-pilot-exam-outline",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Pilot exam outline (listed by search; pilot mid-Dec 2026 to Jan 2027 per search summary)"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Prerequisites",
+        "Validity length and CPE rules",
+        "Study hours"
+      ],
+      "training_usd_low": 8260,
+      "training_usd_high": 8260,
+      "exam_usd": 999,
+      "cost_source": 0,
+      "cost_notes": "GIAC attempt US $999; retake $899; practice exam $399. SANS SEC545 tuition $8,260 (secondary). Training is optional but expensive.",
+      "study_hours": null,
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": 499,
+        "notes": "Renewal $499 (GIAC pricing page). Validity length and CPE rules not read."
+      },
+      "experience_window_years": null,
+      "prerequisites": "Unknown (not read). GIAC exams are proctored, 120 days to complete after activation.",
+      "proves": "Securing AI platforms and GenAI/LLM applications. Aligned with SANS SEC545 per a secondary source.",
+      "phase": null,
+      "optional": true,
+      "id": "giac-gaips",
+      "name": "GIAC AI Platform Security (GAIPS)",
+      "issuer": "GIAC / SANS",
+      "category": "ai-security",
+      "sources": [
+        {
+          "url": "https://www.giac.org/pricing",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "GAIPS $999, renewal $499"
+        },
+        {
+          "url": "https://www.sans.org/cyber-security-courses/genai-llm-application-security",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "SEC545 course (price via search summary)"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Prerequisites",
+        "Validity length and CPE rules",
+        "Study hours"
+      ],
+      "training_usd_low": 5250,
+      "training_usd_high": 5250,
+      "exam_usd": 999,
+      "cost_source": 0,
+      "cost_notes": "GIAC attempt US $999. SANS SEC535 tuition $5,250 (secondary).",
+      "study_hours": null,
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": 499,
+        "notes": "Renewal $499 (GIAC pricing page)."
+      },
+      "experience_window_years": null,
+      "prerequisites": "Unknown (not read).",
+      "proves": "Using AI in offensive security. Aligned with SANS SEC535 per a secondary source.",
+      "phase": null,
+      "optional": true,
+      "id": "giac-goaa",
+      "name": "GIAC Offensive AI Analyst (GOAA)",
+      "issuer": "GIAC / SANS",
+      "category": "ai-security",
+      "sources": [
+        {
+          "url": "https://www.giac.org/pricing",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "GOAA $999, renewal $499"
+        },
+        {
+          "url": "https://www.sans.org/cyber-security-courses/offensive-ai-attack-tools-techniques",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "SEC535 course (price via search summary)"
+        }
+      ]
+    },
+    {
+      "tracker": true,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Prerequisites",
+        "Training price",
+        "Validity length and CPE rules",
+        "Study hours"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 999,
+      "cost_source": 0,
+      "cost_notes": "GIAC attempt US $999. Training course price not found.",
+      "study_hours": null,
+      "renewal": {
+        "validity_years": null,
+        "cpe_required": null,
+        "cpe_cycle_years": null,
+        "annual_fee_usd": null,
+        "cycle_fee_usd": 499,
+        "notes": "Renewal $499 (GIAC pricing page)."
+      },
+      "experience_window_years": null,
+      "prerequisites": "Unknown (not listed on the page read).",
+      "proves": "Applying AI (LLMs, RAG, agentic AI) and automation across offensive, defensive and cloud security operations. CyberLive hands-on exam, 82 questions, 3 hours, pass at 70%.",
+      "phase": null,
+      "optional": true,
+      "id": "giac-gasae",
+      "name": "GIAC AI Security Automation Engineer (GASAE)",
+      "issuer": "GIAC / SANS",
+      "category": "ai-security",
+      "sources": [
+        {
+          "url": "https://www.giac.org/certifications/ai-security-automation-engineer-gasae",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Exam format and objectives"
+        },
+        {
+          "url": "https://www.giac.org/pricing",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "GASAE $999, renewal $499"
+        }
+      ]
+    },
+    {
+      "tracker": false,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Whether any paid OWASP-endorsed training exists (not researched)"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 0,
+      "cost_source": 0,
+      "cost_notes": "Free to read. Ten risks: prompt injection, sensitive information disclosure, supply chain, data and model poisoning, improper output handling, excessive agency, system prompt leakage, vector and embedding weaknesses, misinformation, unbounded consumption.",
+      "study_hours": {
+        "low": 8,
+        "high": 15,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {},
+      "experience_window_years": null,
+      "prerequisites": "None.",
+      "proves": "A free risk list, not a certification. No OWASP certificate for it was found on the page read.",
+      "phase": null,
+      "optional": false,
+      "id": "owasp-llm-top10",
+      "name": "OWASP Top 10 for LLM and GenAI Applications (2025)",
+      "issuer": "OWASP GenAI Security Project",
+      "category": "ai-security-resource",
+      "sources": [
+        {
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "2025 list of ten risks"
+        }
+      ]
+    },
+    {
+      "tracker": false,
+      "availability": "available",
+      "hard_prereqs": null,
+      "topics": [],
+      "unknowns": [
+        "Revised version timing"
+      ],
+      "training_usd_low": null,
+      "training_usd_high": null,
+      "exam_usd": 0,
+      "cost_source": 0,
+      "cost_notes": "Free. AI RMF 1.0 (Jan 26, 2023) is being revised under the White House AI Action Plan; a GenAI profile (NIST-AI-600-1, Jul 26, 2024) and a critical infrastructure profile concept note (Apr 7, 2026) exist.",
+      "study_hours": {
+        "low": 8,
+        "high": 15,
+        "basis": "planning estimate by this project, not vendor-published"
+      },
+      "renewal": {},
+      "experience_window_years": null,
+      "prerequisites": "None.",
+      "proves": "A voluntary framework, not a certification. NIST publishes it free.",
+      "phase": null,
+      "optional": false,
+      "id": "nist-ai-rmf",
+      "name": "NIST AI Risk Management Framework (AI RMF 1.0)",
+      "issuer": "NIST",
+      "category": "ai-governance-resource",
+      "sources": [
+        {
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "Framework status and profiles"
+        }
+      ]
+    }
+  ],
+  "business_side": [
+    {
+      "topic": "Insurance",
+      "summary": "A small security consultancy should look at Technology E&O (professional liability) plus cyber liability; a combined policy is often cheaper than separate ones. E&O is not generally legally required but clients commonly require it. Typical contract minimums are $1M general liability and $1M-$5M tech E&O/cyber, with $2M often requested. Rough cost: about $150-$300 a month for a small firm with cyber coverage; TechInsurance reports a median tech E&O of about $83 a month.",
+      "sources": [
+        {
+          "url": "https://www.techinsurance.com/technology-business-insurance/cybersecurity/cost",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Median tech E&O cost"
+        },
+        {
+          "url": "https://www.insureon.com/technology-business-insurance/cybersecurity",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "What clients require"
+        },
+        {
+          "url": "https://insuranceproagencies.com/insurance/for/security-consultants",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Cost and limits"
+        }
+      ],
+      "unknowns": [
+        "Real quotes for Georgia",
+        "Whether pen-test work is excluded by specific carriers"
+      ]
+    },
+    {
+      "topic": "SOC 2",
+      "summary": "SOC 2 is an attestation report, not a certification. Only an independent licensed CPA firm can issue it. A security services firm can prepare clients for SOC 2 and partner with a CPA firm, but cannot issue one.",
+      "sources": [
+        {
+          "url": "https://soc2-auditors.com/insights/soc-2-auditor-requirements",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Who may issue a SOC 2 report"
+        },
+        {
+          "url": "https://shipreadymetrics.com/docs/soc-2/who-can-perform",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Attestation, not certification"
+        }
+      ],
+      "unknowns": [
+        "SOC 2 for her own firm: cost and timing not researched"
+      ]
+    },
+    {
+      "topic": "CMMC (only if she serves defense contractors)",
+      "summary": "A Level 2 C3PAO assessment is required only when a contract designates it. Registered Practitioner Organizations (RPOs) are optional readiness consultants. A secondary source says DoD suspended Phase II in July 2026, so new Level 2 C3PAO requirements are paused; confirm before selling CMMC services. Secondary fee figures: Registered Practitioner $600 initial and $500 yearly; RPO $6,000 initial and $5,000 yearly; C3PAO assessments about $30,000-$150,000 for the client.",
+      "sources": [
+        {
+          "url": "https://www.ecfr.gov/current/title-48/section-252.204-7021",
+          "tier": "official",
+          "read_on": "2026-12-03",
+          "note": "DFARS clause on CMMC level requirements (listed by search)"
+        },
+        {
+          "url": "https://thedefensecompliancereport.com/cmmc-rpo-vs-c3pao/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "RPO vs C3PAO"
+        },
+        {
+          "url": "https://securityboulevard.com/2026/12/cmmc-is-still-paused-here-is-what-defense-contractors-still-owe/",
+          "tier": "secondary",
+          "read_on": "2026-12-03",
+          "note": "Phase II pause reported Dec 2026"
+        }
+      ],
+      "unknowns": [
+        "Current CMMC phase status (verify with DoD sources)",
+        "Fee figures come from secondary pages"
+      ]
+    },
+    {
+      "topic": "FedRAMP",
+      "summary": "Not researched. Mark unknown; research only if a federal cloud client appears.",
+      "sources": [],
+      "unknowns": [
+        "Everything"
+      ]
+    },
+    {
+      "topic": "Business setup and licensing",
+      "summary": "Entity formation, Georgia licensing rules for security or investigations work, contracts, rules of engagement and written authorization templates for pentests were not researched.",
+      "sources": [],
+      "unknowns": [
+        "Georgia licensing requirements",
+        "Contract templates",
+        "Authorization/rules-of-engagement templates"
+      ]
+    }
+  ],
+  "not_researched": [
+    "ISO/IEC 42001 AI management system implementer/auditor courses",
+    "CompTIA CySA+ / PenTest+ / SecurityX",
+    "CSA CCSK and Trusted AI Safety Expert",
+    "ISC2 CGRC",
+    "Microsoft SC-200 and SC-300 pricing",
+    "AWS free training paths"
+  ]
+}
